@@ -14,10 +14,10 @@ This project implements a traffic light controller for an intersection of two on
 
 A real-time demonstration of the traffic light controller running on the Cyclone III FPGA board, showing the LED outputs and 7-segment countdown display responding to the car sensor switches.
 
-🎥 [Watch Demo Video](FPGA%20Demo)
+🎥 [Watch Demo Video](demo/fpga_demo.mp4)
 
 ### FPGA Synthesis (Quartus)
-1. Open `Traffic_Light_Controller.qpf` in Quartus
+1. Open `Traffic_Ligh_Controller.qpf` in Quartus
 2. Compile the project (Processing → Start Compilation)
 3. Program the Cyclone III FPGA
 4. Use the onboard switches as car sensors and observe the LEDs and 7-segment display
